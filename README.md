@@ -120,15 +120,15 @@ js/app.js
 
 ### Registro de Usuario
 
-![Registro de un nuevo usuario](/registro-lab.png)
+![Registro de un nuevo usuario](screenshots/registro.jpg)
 
 ### Inicio de Sesión
 
-![Inicio de sesión](/login-lab.png)
+![Inicio de sesión](screenshots/login.jpg)
 
 ### Dashboard
 
-![Dashboard](/dashboard-lab.png)
+![Dashboard](screenshots/dashboard.jpg)
 
 ---
 
@@ -146,9 +146,11 @@ js/app.js
 
 ## ✍️ Observaciones
 
-EDITAME
+Dificultades: Al probar la aplicación con el servidor de VSCode (Live Preview) en un navegador externo, la aplicación funciona cuando se abre "127.0.0.1:3000" pero NO funciona si se abre "localhost:3000" (aunque ambas direcciones deberían significar lo mismo); en este último caso, la página carga pero el script no funciona (como puede verse en la consola).
 
-[Enlace al Proyecto](EDITAME)
+Excelente actividad, muy ilustrativa para aprender a implementar autenticación.
+
+[Enlace al Proyecto](https://materialknight.github.io/lab-auth-firebase/)
 
 ---
 
